@@ -1,6 +1,70 @@
-# Meson build system
-/_build
-/compile_commands.json
+# GEGL WebAssembly Build Artifacts
 
-# Atom
-/.vscode
+# No JavaScript in TypeScript projects
+**/*.js
+**/*.js.map
+!install/wasm/*.js
+!install/iframe/*.js
+
+# Build directories
+build-dual/
+build-main/
+build-side/
+install/
+dist/
+npm/
+_build/
+
+# Emscripten build files
+*.wasm
+*.wat
+emscripten-cross.txt
+compile_commands.json
+
+# Deno
+deno.lock
+
+# NPM (only for publishing)
+node_modules/
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime test files
+*.tmp
+temp_*
+test_*
+
+# Meson build files
+meson-private/
+meson-logs/
+
+# Cache directories
+.cache/
+.tscache/
+
+# Coverage reports
+coverage/
+.nyc_output/
+
+# Temporary files
+*.swp
+*.swo
+*~
+
+# Debug files
+gdb.txt
+core
+*.dmp
